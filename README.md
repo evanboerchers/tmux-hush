@@ -2,12 +2,16 @@
 
 A calm, minimal dark theme for tmux.
 
-<!-- screenshot: ![hush](screenshot.png) -->
+![hush](screenshot.png)
 
 - Status bar at the bottom: the session on the left, then windows, with time and date on the right. The session block turns amber while the prefix is held.
 - Window tabs: dim index and clear name. The current window is raised, and the last window is in italics. Glyphs mark zoom and bell.
 - Thin pane borders, green around the active pane. A pane-number tab shows only when a window has 2+ panes.
 - Messages fill the whole bar.
+
+The window tree (`prefix w`):
+
+![hush window tree](screenshot-tree.png)
 
 ## Requirements
 
